@@ -1,0 +1,26 @@
+stadium_id,stadium,median_crosswind_share,n_games_with_crosswind
+WAS00,Northwest Stadium,0.771,96
+DEN00,Empower Field at Mile High,0.6,100
+SEA00,Lumen Field,0.44,98
+MIN98,TCF Bank Stadium,0.892,17
+NYC01,MetLife Stadium,0.759,188
+SFO01,Levi's Stadium,0.326,101
+CIN00,Paycor Stadium,0.716,93
+OAK00,Ring Central Coliseum,,0
+LAX97,StubHub Center,0.673,21
+CAR00,Bank of America Stadium,0.86,95
+CHI98,Soldier Field,0.783,97
+JAX00,EverBank Stadium,0.701,83
+LAX99,Los Angeles Memorial Coliseum,0.176,21
+NAS00,Nissan Stadium,0.696,95
+BAL00,M&T Bank Stadium,0.609,98
+MIA00,Hard Rock Stadium,0.521,91
+KAN00,GEHA Field at Arrowhead Stadium,0.656,102
+TAM00,Raymond James Stadium,0.654,100
+BOS00,Gillette Stadium,0.832,100
+BUF00,Highmark Stadium,,0
+PIT00,Acrisure Stadium,0.811,93
+PHI00,Lincoln Financial Field,0.802,102
+SDG00,Qualcomm Stadium,,0
+GNB00,Lambeau Field,0.626,100
+CLE00,Huntington Bank Field,0.687,94
